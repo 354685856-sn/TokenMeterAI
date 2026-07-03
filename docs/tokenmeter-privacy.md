@@ -1,14 +1,16 @@
 # Privacy Policy for TokenMeter AI
 
-Effective date: May 14, 2026
+Effective date: May 15, 2026
 
-TokenMeter AI is an offline calculator for estimating AI token usage and API costs.
+TokenMeter AI is an iPhone utility for bring-your-own-key Live Ask and local actual-usage history, with optional Token Pulse Mac bridge support for real local desktop usage.
 
 ## Data Collection
 
 TokenMeter AI does not collect personal data on external servers.
 
-The app may store your calculator inputs locally on your device, such as pasted text, selected model, expected output tokens, cached context percentage, and monthly usage assumptions.
+The app stores settings and safe usage history locally on your device. Usage history is intended to store aggregate fields such as provider, model, source type, token counts, and timestamp. Prompt and response text are not stored in history.
+
+Provider API keys for DeepSeek, OpenAI, Anthropic, and Gemini are stored in the device Keychain. They are not stored in UserDefaults and are not sent to a TokenMeter server.
 
 ## Tracking
 
@@ -20,7 +22,9 @@ TokenMeter AI does not include advertising SDKs, third-party analytics SDKs, or 
 
 ## Network Use
 
-TokenMeter AI does not require an account or server connection for its core calculations.
+Live Ask sends the prompt you enter directly from your device to the selected official provider API using the provider API key you saved on this device. Supported providers in the app UI are DeepSeek, OpenAI, Anthropic, and Gemini.
+
+Token Pulse Mac bridge, when used, connects to a Mac bridge URL that you enter manually or discover on your local network. It reads aggregate usage only. It does not return prompts, replies, tool arguments, API keys, or secrets.
 
 ## Data Deletion
 
@@ -31,4 +35,3 @@ You can reset the calculator in the app or delete the app from your device to re
 For privacy questions, contact:
 
 **Email:** 354685856@qq.com
-

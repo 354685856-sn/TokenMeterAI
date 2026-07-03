@@ -6,7 +6,7 @@ TokenMeter AI
 
 ## Subtitle
 
-AI usage and cost estimator
+Real AI token usage, BYOK
 
 ## Category
 
@@ -18,28 +18,27 @@ Apple's lowest paid price tier. App Store Connect will display local currency by
 
 ## Description
 
-TokenMeter AI helps you estimate AI usage before you send a prompt.
+TokenMeter AI helps you see real AI token usage without sending your API keys or prompts through a TokenMeter server.
 
-Paste text, choose what you are making, and get a simple estimate for tokens, cost, or quota. TokenMeter AI can smart-match common AI tools from your text, including ChatGPT, Claude, Gemini, DeepSeek, Doubao, Jimeng, Kimi, Qwen, ERNIE, Spark, Zhipu, Hunyuan, Kling, Hailuo, and more.
+Use Live Ask with your own provider API key to send a real request directly to the official provider API and view the usage returned by that provider. Token Pulse can connect to a local Mac bridge on the same Wi-Fi to read aggregate local usage from supported AI CLI tools.
 
-Built for everyday AI users:
+Built for people who want trustworthy usage numbers:
 
-- Estimate text prompt tokens
-- Compare rough AI API cost
-- Estimate image and video generation quota
-- Smart-match popular AI tools
-- Use on iPhone, iPad, and Mac
-- No account
-- No login
+- Bring your own API key for OpenAI, Anthropic, Gemini, and DeepSeek
+- Send Live Ask requests directly to official provider APIs
+- View actual input, output, cached, and total token usage when returned by the provider
+- Store API keys only in the iPhone Keychain
+- Connect to a same-Wi-Fi Mac bridge for aggregate Codex, Claude Code, Cursor, and Gemini CLI usage
+- Keep usage summaries local to your device
+- No TokenMeter account
 - No ads
 - No tracking
-- No server required
 
-Token, cost, and quota numbers are estimates. Provider billing pages remain the source of truth.
+Token Pulse is local-network only. It does not upload prompts, replies, tool arguments, API keys, or secrets. Provider dashboards and billing pages remain the source of truth for final billing.
 
 ## Keywords
 
-AI, token, calculator, ChatGPT, Claude, Gemini, DeepSeek, prompt, cost, usage, Doubao, Jimeng
+AI,token,usage,OpenAI,Claude,Gemini,DeepSeek,Codex,Cursor,API key,BYOK,prompt,cost
 
 ## Support URL
 
@@ -51,4 +50,4 @@ https://github.com/354685856-sn/TokenMeterAI/blob/main/docs/tokenmeter-privacy.m
 
 ## Review Notes
 
-TokenMeter AI performs local estimates only. It does not require an account, does not collect personal data, and does not connect to external servers for core calculations.
+TokenMeter AI has two main features. Live Ask sends the user's prompt directly from the device to the selected official AI provider API using the user's own API key. TokenMeter does not proxy these API requests. API keys are stored in the iPhone Keychain. Token Pulse can connect to a local Mac bridge on the same Wi-Fi and displays aggregate local usage only; the bridge does not return prompts, replies, tool arguments, API keys, or secrets. The app does not track users and does not include analytics or advertising SDKs.
